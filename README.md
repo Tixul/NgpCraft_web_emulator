@@ -75,7 +75,7 @@ git clone https://github.com/Tixul/Ngpcraft_emulator.git ../Ngpcraft_emulator
 git -C ../Ngpcraft_emulator checkout b2f8318b817dff486bf78c18c997459c36e0940c
 ```
 
-The shipped build was tested with **Emscripten 4.0.23**, the desktop core ABI 18, CMake and a CMake-supported build tool. Install and activate Emscripten separately; its SDK is not part of this repository. See the official [Emscripten build documentation](https://emscripten.org/docs/compiling/Building-Projects.html).
+The shipped build was tested with **Emscripten 4.0.23**, the desktop core ABI 20, CMake and a CMake-supported build tool. Install and activate Emscripten separately; its SDK is not part of this repository. See the official [Emscripten build documentation](https://emscripten.org/docs/compiling/Building-Projects.html).
 
 With the Emscripten environment active:
 

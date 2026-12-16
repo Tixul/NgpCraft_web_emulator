@@ -1,19 +1,19 @@
 {
-  "desktop_commit": "21cf0f73e64149f202bf5dbec95433c72273d303",
+  "desktop_commit": "d7c662e802028a93a646f44a547ece64ef79efe4",
   "source_sha256": {
     "cpp/src/apu.cpp": "2c9123b0f3d67393ec075b3f7eab7829f2bdcdac0df4a67f26a9ff16edef09d4",
-    "cpp/src/core.cpp": "1eeeb4a7a0c2bbc8c9524a987f52fa7f3a3f05edd1ca684edcdd932a1275aed5",
-    "cpp/src/execute.cpp": "61ecadf002cedb2727ece17187053644a129c7d929ab22decc9110243bcfd4f0",
-    "cpp/src/memory.cpp": "4f3519d1fc15328bae34209c8915b49681f42da5bce736a1d0f0e3a43c7ab96d",
-    "cpp/src/mem_family.cpp": "fde8a6985c7eee5e96b24855e39234daab22561485fa311a5e8ef6bed330455c",
-    "cpp/src/reg_family.cpp": "29f9a333512b98a4d215f7331be3774e504772e1aa48428f96068044854a1f1e",
-    "cpp/src/render.cpp": "4c01074453dd83338dd2d89c0e4427fa55b00b80f44404ed72f15a69e5786842",
-    "cpp/src/z80.cpp": "9bb95c3765a2a564d2f740476cd64c0251006c2080873078b556de84e8f76e51",
+    "cpp/src/core.cpp": "259db1e060c09227270d793a7d2967b7b6aae136b6460d7e80ad81f1906d3fd2",
+    "cpp/src/execute.cpp": "eafabc703a9be7460f7b60f7f5184390228548ea576ed61946688a60a82cbab9",
+    "cpp/src/memory.cpp": "e7aacc73378722c21fccb45ffcb827e36b0684d77b423b878e8bab4ac3bf0a5b",
+    "cpp/src/mem_family.cpp": "a51a8ff2439477466dfaf96f7fdec09130b640126ac91679eb96b9231baf6322",
+    "cpp/src/reg_family.cpp": "42071340629e8895f93f28bfd30d1dafcbd030f96e29aa1c5fe669f318011cc6",
+    "cpp/src/render.cpp": "e80c2728f7012aea1786737a1bd3aaf9e058678fff721e3d0af38ba01e29ba80",
+    "cpp/src/z80.cpp": "42be4d8fd8297c83c6bbf7baf244b0070893ad63a116c4bc14843c9288554e2b",
     "cpp/src/apu.hpp": "3c19db368db05e4deb6b62c8fa3ae433f58c8ae45f8d959b93ef2361ae505e3d",
-    "cpp/src/machine.hpp": "ec7c18910bce1430709bf842f5ce32a420671153f58768305dd119b6bac3e5bf",
-    "cpp/src/z80.hpp": "589a5372a10664fa730eaf87923dd97f95a796db568cdc54018068d53383ed2e",
-    "cpp/include/ngpc_core.h": "bcfe17853ad9779dd8519e30d83ca22a4a9110ec2278bde98b6d188feeae7c35",
-    "hle_bios/bios_hle.bin": "4bb8a915c456bc4efb869eb607669d91af15849e02b4014b2c43317752a41dd9"
+    "cpp/src/machine.hpp": "471b754c1a733ac4ed8290cacb9aeaaab806914d0ac206209deb5aa9988f40cb",
+    "cpp/src/z80.hpp": "10aa56f73afc9af77a2ce04bcd65320696959fe8a34057d03fa7dc5134d13d5c",
+    "cpp/include/ngpc_core.h": "e992cf25e2830466f8bfacb5c9d97a9c43864e7ad37e58253fd9ca1382ddf5bc",
+    "hle_bios/bios_hle.bin": "106903da4fbbbb974ef5cfce0355c51dbc36cc8f91a0443af212479d16ea4a20"
   },
   "files": {
     "compact.html": {
@@ -57,9 +57,9 @@
       "sha256": "030389b854ff6f4bcb3e453a5b821e7db48d5849c1b84a610b35e3571af938d7"
     },
     "ngpcraft.wasm": {
-      "bytes": 122717,
-      "gzip_bytes": 29638,
-      "sha256": "9c7ce91e86bce6a8d11b8fef5def2161f5f31f262de0a43bf5f5cd84e223829b"
+      "bytes": 132178,
+      "gzip_bytes": 34034,
+      "sha256": "c5010f527c3d16cbcf7d038232ceb87f5be56b7580333fb927ce22d62d2b2288"
     },
     "player.js": {
       "bytes": 34377,
